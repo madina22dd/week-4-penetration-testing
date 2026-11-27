@@ -70,6 +70,14 @@ Ethical Considerations
 
 All testing was performed within the designated educational lab environment. Confidential patient information and sensitive credentials are excluded from this public repository.
 
+Evidence
+![Screenshot 1](Screenshot%202026-11-27%20061643.png)
+
+![Screenshot 2](Screenshot%202026-11-27%20061828.png)
+
+![Screenshot 3](Screenshot%202026-11-27%20072345.png)
+
+![Screenshot 4](Screenshot%202026-11-28%20062512.png)
 Conclusion
 
 This project provided practical exposure to web application authentication weaknesses, document encryption, password recovery, and vulnerability assessment.
